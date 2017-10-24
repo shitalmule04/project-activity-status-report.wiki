@@ -29,8 +29,8 @@ Sr. No | Name | PRN No. | Email ID | Phone No.
 
 Interactions|Date and Time|Task Assigned
 ------------|-------------|-------------
-1.|15/09/2017 3:00 pm to 4:00 pm (Through video interaction)|**1.** Join and use IRC channels (#pyconpune, #dgplug, ##universty-outreach, #ritinlug). **2.** To study, document and use GitHub, GitHub organization.
-2.|29/09/2017 3:00 pm to 4:00 pm (Through IRC channel)|**1.** Learn how to talk on IRC instead of any hangout chat. **2.** Write a blog on git and how to communicate on IRC channel  using GitHub, pelican. **3.** Learn complete Python. Use **Python for You and Me** book.
+[1]|15/09/2017 3:00 pm to 4:00 pm (Through video interaction)| [1] Join and use IRC channels (#pyconpune, #dgplug, ##universty-outreach, #ritinlug). [2] To study, document and use GitHub, GitHub organization.
+[2]|29/09/2017 3:00 pm to 4:00 pm (Through IRC channel)| [1] Learn how to talk on IRC instead of any hangout chat. [2] Write a blog on git and how to communicate on IRC channel  using GitHub, pelican. [3] Learn complete Python. Use Python for You and Me book.
 
 ##  3. Task Accomplishment Details
  This section includes individual task accomplishment report.
