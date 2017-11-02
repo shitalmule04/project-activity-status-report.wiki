@@ -1,6 +1,6 @@
 ### **Individual Members Activity Reports**
 * [Shital Mule](https://github.com/shitalmule04/project-activity-status-report/wiki/Shital-Mule)
-* [Ganesh Hubale](https://github.com/ganeshhubale/project_readit_status/wiki)
+* [Ganesh Hubale]()
 * [Daivshala Vighne](https://github.com/daivshala/project-activity-status-report/wiki)
 
 ### **Group Activity Status Reports**
