@@ -46,7 +46,7 @@ Interactions|Date and Time|Task Assigned
    * Link: https://shitalmule04.github.io/category/irc.html
 * Task-4: Write posts on Git.
    * Status: Done
-   * Link: https://shitalmule04.github.io/category/githubgit.html
+   * Link: https://shitalmule04.github.io/category/git.html
 * Task-5: Complete Python for you and me book, push programs on GitHub.
    * Status: In progress
    * Link: https://github.com/shitalmule04/python-learning
